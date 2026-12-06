@@ -1,0 +1,67 @@
+{
+  "region": "KR",
+  "short_max_seconds": 180,
+  "top_n": 10,
+  "people": [
+    {
+      "id": "mimimiNu",
+      "name": "미미미누",
+      "aliases": [
+        "미미미누"
+      ],
+      "ambiguous_aliases": [],
+      "context_words": [],
+      "exclude_words": [],
+      "official_channel_ids": []
+    },
+    {
+      "id": "jinyoung",
+      "name": "진영 (갓세븐)",
+      "aliases": [
+        "히데오",
+        "유바비"
+      ],
+      "ambiguous_aliases": [
+        "진영",
+        "박진영"
+      ],
+      "context_words": [
+        "갓세븐",
+        "GOT7",
+        "got7",
+        "갓7",
+        "100일의 거짓말",
+        "100일의거짓말"
+      ],
+      "exclude_words": [
+        "JYP",
+        "jyp",
+        "JYP엔터",
+        "박진영 대표",
+        "프로듀서",
+        "원더걸스",
+        "트와이스",
+        "스트레이키즈",
+        "Rain",
+        "정지훈",
+        "노모",
+        "메이저",
+        "감독",
+        "시상식"
+      ],
+      "official_channel_ids": []
+    },
+    {
+      "id": "johnpark",
+      "name": "존박",
+      "aliases": [
+        "존박",
+        "John Park"
+      ],
+      "ambiguous_aliases": [],
+      "context_words": [],
+      "exclude_words": [],
+      "official_channel_ids": []
+    }
+  ]
+}

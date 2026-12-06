@@ -1,0 +1,36 @@
+name: daily-yt-trend
+
+on:
+  schedule:
+    - cron: "0 23 * * *"   # 매일 23:00 UTC = 한국시간 08:00
+  workflow_dispatch: {}      # 수동 실행
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-yt-trend
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 수집
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          PYTHONIOENCODING: utf-8
+        run: python src/collect.py
+      - name: 사이트 생성
+        run: python src/build_site.py
+      - name: 커밋
+        run: |
+          git config user.name "yt-trend-bot"
+          git config user.email "yt-trend-bot@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "daily update $(TZ=Asia/Seoul date +%F)"
+          git push
