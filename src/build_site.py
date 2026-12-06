@@ -17,39 +17,60 @@ KST = timezone(timedelta(hours=9))
 e = html.escape
 
 CSS = """
-:root{--bg:#f6f6f4;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--line:#e4e4df;--acc:#b82a14}
-@media(prefers-color-scheme:dark){:root{--bg:#151514;--fg:#f0f0ec;--mut:#a0a09a;--card:#1f1f1d;--line:#32322f;--acc:#ff7a5c}}
-*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,"Noto Sans KR",sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:880px;margin:0 auto;padding:24px 16px 60px}a{color:inherit;text-decoration:none}
-h1{margin:0 0 4px;font-size:24px}h2{font-size:18px;margin:28px 0 10px}.sub{color:var(--mut);font-size:13px}
-.crumb{font-size:13px;color:var(--mut);margin-bottom:14px}.crumb a{text-decoration:underline}
-.banner{background:#fff4d6;color:#5c4400;border:1px solid #ecd48a;border-radius:8px;padding:10px 12px;margin:14px 0;font-size:13px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
-.kw{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;transition:.15s}
-.kw:hover{border-color:var(--acc);transform:translateY(-2px)}.kw h2{margin:0 0 6px;font-size:20px}
-.kw .n{font-size:13px;color:var(--mut)}.kw .t{margin-top:12px;font-size:13px;border-top:1px solid var(--line);padding-top:10px}
-.kw .go{margin-top:10px;color:var(--acc);font-size:13px;font-weight:600}
-.day{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px}
-.day:hover{border-color:var(--acc)}.day b{font-size:16px}.day .d2{font-size:13px;color:var(--mut)}.day .arrow{color:var(--acc)}
-.bar{display:flex;gap:12px;align-items:center;margin:14px 0}label{font-size:13px;cursor:pointer}
-.card{display:grid;grid-template-columns:28px 64px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
-h3.v a:hover{text-decoration:underline;color:var(--acc)}.thumb{text-decoration:none}
-.rank{font-weight:700;color:var(--acc);text-align:center}.thumb{width:64px;height:64px;border-radius:8px;display:grid;place-items:center;color:#0006}
-h3.v{margin:0;font-size:15px;line-height:1.35}.meta{margin:2px 0 4px;font-size:12px;color:var(--mut)}
-.score{text-align:right}.score b{display:block;font-size:18px}.score small{color:var(--mut);font-size:11px}
-.b{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;margin-right:4px;border:1px solid var(--line)}
-.b.ok{background:#e3f4e6;color:#1b5e2a;border-color:#bfe2c5}.b.warn{background:#eef0f3;color:#44515f}.b.review{background:#fde8e4;color:#8a2412;border-color:#f3c2b9}
-ol{list-style:none;padding:0;margin:0;columns:2;gap:12px}ol li{padding:6px 0;border-bottom:1px solid var(--line);break-inside:avoid}
-ol li span{display:inline-block;width:24px;color:var(--acc);font-weight:700}ol li em{float:right;color:var(--mut);font-style:normal;font-size:12px;margin-right:8px}
-.kwbox h3{font-size:15px;margin:16px 0 6px}.kwbox ol{columns:1}.empty{color:var(--mut)}.foot{margin-top:32px;color:var(--mut);font-size:12px}
-.nav{display:flex;justify-content:space-between;margin-top:20px;font-size:14px}.nav a{color:var(--acc)}
-@media(max-width:640px){.grid{grid-template-columns:1fr}.card{grid-template-columns:24px 1fr auto}.thumb{display:none}ol{columns:1}}
+:root{color-scheme:light dark;--bg:#f5f4ef;--fg:#1b1a17;--mut:#5d5b54;--card:#fff;--line:#e2e0d8;--acc:#b82a14;
+--rev-bg:#fbe9e5;--rev-fg:#8a2412;--wide-bg:#ebeef1;--wide-fg:#3f4b57;--ban-bg:#fff4d6;--ban-fg:#5c4400;--ban-line:#ecd48a}
+@media(prefers-color-scheme:dark){:root{--bg:#141413;--fg:#efeee9;--mut:#a6a49d;--card:#1d1d1b;--line:#302f2c;--acc:#ff7a5c;
+--rev-bg:#3a1c15;--rev-fg:#ffb9a8;--wide-bg:#26292d;--wide-fg:#b9c3cd;--ban-bg:#33290c;--ban-fg:#f1dd9a;--ban-line:#5c4a14}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.55 "Pretendard Variable",Pretendard,system-ui,-apple-system,"Segoe UI","Malgun Gothic","Noto Sans KR",sans-serif;
+background:var(--bg);color:var(--fg);-webkit-font-smoothing:antialiased;scrollbar-color:var(--line) transparent}
+::selection{background:var(--acc);color:var(--bg)}
+a{color:inherit;text-decoration:none}
+a:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:4px}
+main{max-width:760px;margin:0 auto;padding:28px 16px 72px}main.wide{max-width:1080px}
+h1,h2,h3{text-wrap:balance;font-feature-settings:"tnum"}
+h1{margin:0 0 6px;font-size:1.75rem;line-height:1.25;letter-spacing:-.02em}
+h2{font-size:1.125rem;margin:32px 0 12px;letter-spacing:-.01em}
+.sub{color:var(--mut);font-size:.8125rem}
+.crumb{font-size:.8125rem;color:var(--mut);margin-bottom:18px}.crumb a{text-decoration:underline;text-underline-offset:3px}
+.banner{background:var(--ban-bg);color:var(--ban-fg);border:1px solid var(--ban-line);border-radius:8px;padding:10px 12px;margin:0 0 16px;font-size:.8125rem}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.kwbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 14px}
+.kwbox h2{margin:0;font-size:1.25rem}.kwbox h2 a:hover{color:var(--acc)}
+.kwbox .n{margin:2px 0 14px;font-size:.8125rem;color:var(--mut)}
+.lead{display:grid;grid-template-columns:54px minmax(0,1fr);gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lead:hover .lv{color:var(--acc)}.lt{display:block;font-size:.75rem;color:var(--acc);font-weight:700;margin-bottom:2px}
+.lv{font-size:.875rem;line-height:1.4;font-weight:600;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;transition:color .15s}
+.kwbox h3{font-size:.875rem;margin:18px 0 4px}
+.go{display:inline-block;margin-top:14px;color:var(--acc);font-size:.8125rem;font-weight:700;text-underline-offset:3px}.go:hover{text-decoration:underline}
+ol{list-style:none;padding:0;margin:0;font-variant-numeric:tabular-nums}
+ol li{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line);font-size:.875rem}
+ol li:last-child{border-bottom:0}ol li span{width:1.4em;color:var(--mut);font-size:.75rem}ol li:nth-child(-n+3) span{color:var(--acc);font-weight:700}
+ol li em{margin-left:auto;color:var(--mut);font-style:normal;font-size:.75rem}
+.day{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:8px;transition:border-color .15s}
+.day:hover{border-color:var(--acc)}.day b{font-size:1rem;font-variant-numeric:tabular-nums}.day .d2{font-size:.8125rem;color:var(--mut)}.day .arrow{color:var(--acc);font-size:.8125rem;font-weight:700;white-space:nowrap}
+.bar{display:flex;gap:12px;align-items:center;margin:16px 0 0}label{font-size:.8125rem;cursor:pointer}input[type=checkbox]{accent-color:var(--acc)}
+.card{display:grid;grid-template-columns:2rem 54px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;transition:border-color .15s}
+.card:hover{border-color:var(--acc)}
+.thumb{display:block;width:54px;height:96px;border-radius:6px;overflow:hidden;background:var(--line)}.thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.rank{font-weight:700;color:var(--mut);text-align:center;font-size:1.0625rem;font-variant-numeric:tabular-nums}.card:nth-of-type(-n+3) .rank{color:var(--acc)}
+h3.v{margin:0;font-size:.9375rem;line-height:1.4;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+h3.v a:hover{text-decoration:underline;text-underline-offset:3px;color:var(--acc)}
+.meta{margin:3px 0 0;font-size:.8125rem;color:var(--mut)}.flags{margin:6px 0 0}
+.score{text-align:right;font-variant-numeric:tabular-nums}.score b{display:block;font-size:1.25rem;line-height:1.2}.score small{color:var(--mut);font-size:.75rem}
+.b{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:99px;margin-right:6px}
+.b.review{background:var(--rev-bg);color:var(--rev-fg)}.b.warn{background:var(--wide-bg);color:var(--wide-fg)}
+.empty{color:var(--mut)}.foot{margin-top:36px;color:var(--mut);font-size:.75rem;line-height:1.6}
+.nav{display:flex;justify-content:space-between;margin-top:24px;font-size:.875rem}.nav a{color:var(--acc);font-weight:600}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+@media(max-width:640px){.card{grid-template-columns:1.5rem 48px minmax(0,1fr);gap:10px}.card .thumb{width:48px;height:86px;grid-row:1/3}
+.card .rank{grid-row:1/3}.card .score{grid-column:3;text-align:left;display:flex;gap:6px;align-items:baseline}.card .score b{font-size:1rem}}
 """
 
-def page(title, body, script=""):
+def page(title, body, script="", wide=False):
     banner = '<div class="banner"><b>샘플 데이터입니다.</b> 실제 영상이 아니며, API 키 연결 전 화면·로직 검증용입니다.</div>' if SAMPLE else ""
     return (f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{e(title)}</title><style>{CSS}</style></head><body><main>{banner}{body}</main><script>{script}</script></body></html>')
+            f'<title>{e(title)}</title><style>{CSS}</style></head><body><main{' class="wide"' if wide else ''}>{banner}{body}</main><script>{script}</script></body></html>')
 
 def analyze(videos, now):
     default_prev = now - timedelta(hours=24)
@@ -72,19 +93,25 @@ def analyze(videos, now):
     rows.sort(key=lambda r: r["score"], reverse=True)
     return rows, dropped
 
-def card(r, rank, now):
-    badge, cls = ("쇼츠 확인됨", "ok") if r["shorts"] else ("3분 이하 영상", "warn")
-    rev = '<span class="b review">확인 필요</span>' if r["status"] == "review" else ""
-    delta = f'+{fmt_num(r["views"] - r["prev_views"])}' if r.get("prev_views") is not None else "신규"
-    hue = sum(map(ord, r["id"])) * 37 % 360
+def thumb(r, link=True):
     url = (f'https://www.youtube.com/shorts/{r["id"]}' if r["shorts"] else f'https://www.youtube.com/watch?v={r["id"]}')
+    img = f'https://i.ytimg.com/vi/{r["id"]}/mqdefault.jpg'
+    inner = f'<img src="{img}" alt="" loading="lazy" width="54" height="96" referrerpolicy="no-referrer">'
+    if not link: return url, f'<span class="thumb">{inner}</span>'
+    return url, (f'<a class="thumb" href="{url}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">{inner}</a>')
+
+def card(r, rank, now):
+    url, th = thumb(r)
     link = f'href="{url}" target="_blank" rel="noopener noreferrer"'
-    return (f'<article class="card{"" if r["shorts"] else " noshorts"}"><div class="rank">{rank}</div>'
-            f'<a class="thumb" {link} style="background:hsl({hue} 40% 85%)">▶</a><div class="info">'
+    delta = f'+{fmt_num(r["views"] - r["prev_views"])}' if r.get("prev_views") is not None else "신규"
+    flags = ""
+    if r["status"] == "review": flags += f'<span class="b review">확인 필요 · 매칭 {e(r["alias"])}</span>'
+    if not r["shorts"]: flags += '<span class="b warn">가로 영상 (3분 이하)</span>'
+    flags = f'<p class="flags">{flags}</p>' if flags else ""
+    return (f'<article class="card{"" if r["shorts"] else " noshorts"}"><div class="rank">{rank}</div>{th}<div class="info">'
             f'<h3 class="v"><a {link}>{e(r["title"])}</a></h3><p class="meta">{e(r["channel_title"])} · {int(hours_since(r["published_at"], now))}시간 전 · '
-            f'조회수 {fmt_num(r["views"])} ({delta})</p><p><span class="b {cls}">{badge}</span>'
-            f'<span class="b">별칭: {e(r["alias"])}</span>{rev}</p></div>'
-            f'<div class="score"><b>{fmt_num(r["score"])}</b><small>회/시간<br>{"증가량" if r["mode"]=="delta" else "평균(첫날)"}</small></div></article>')
+            f'조회수 {fmt_num(r["views"])} ({delta})</p>{flags}</div>'
+            f'<div class="score"><b>{fmt_num(r["score"])}</b><small>회/시간 · {"증가량" if r["mode"]=="delta" else "평균(첫날)"}</small></div></article>')
 
 TOGGLE = ("const c=document.getElementById('only');function f(){document.querySelectorAll('.card.noshorts')"
           ".forEach(x=>x.style.display=c.checked?'none':'')}if(c){c.onchange=f;f();}")
@@ -155,13 +182,20 @@ def main():
     cards = ""
     for p in cfg["people"]:
         d, n, top, kws = summary[p["id"]][0]
-        cards += (f'<div class="kwbox"><a class="kw" href="{p["id"]}.html"><h2>{e(p["name"])}</h2><div class="n">최근 리포트 {d} · 영상 {n}건</div>'
-                  f'<div class="t">{("🔥 " + e(top["title"][:34])) if top else "해당 영상 없음"}</div><div class="go">일별 리포트 보기 →</div></a>'
-                  f'<h3>연관 검색어 <span class="sub">Top 10</span></h3>'
-                  + (f'<ol>{kw_list(kws)}</ol>' if kws else '<p class="empty">키워드 없음</p>') + '</div>')
+        lead = ""
+        if top:
+            _u, th = thumb(top, link=False)
+            lead = (f'<a class="lead" href="{p["id"]}_{d}.html">{th}'
+                    f'<span><span class="lt">급등 1위</span><span class="lv">{e(top["title"])}</span></span></a>')
+        else:
+            lead = '<p class="empty">해당 영상 없음</p>'
+        cards += (f'<section class="kwbox"><h2><a href="{p["id"]}.html">{e(p["name"])}</a></h2><p class="n">최근 리포트 {d} · 영상 {n}건</p>{lead}'
+                  f'<h3>연관 검색어 Top 10</h3>'
+                  + (f'<ol>{kw_list(kws)}</ol>' if kws else '<p class="empty">키워드 없음</p>') +
+                  f'<a class="go" href="{p["id"]}_{d}.html">{d} 리포트 보기 →</a></section>')
     body = (f'<h1>숏폼 트렌드 모니터</h1><div class="sub">한국 · 쇼츠 {cfg["short_max_seconds"]}초 이하 · 매일 1회 업데이트</div>'
             f'<div class="grid">{cards}</div>')
-    (OUT / "index.html").write_text(page("숏폼 트렌드 모니터", body), encoding="utf-8")
+    (OUT / "index.html").write_text(page("숏폼 트렌드 모니터", body, wide=True), encoding="utf-8")
     print("built:", sorted(x.name for x in OUT.glob("*.html")))
 
 main()
