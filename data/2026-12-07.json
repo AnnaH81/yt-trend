@@ -27,11 +27,11 @@
   "channel_title": "아싸이드",
   "published_at": "2026-12-04T02:25:19Z",
   "duration": "PT42S",
-  "views": 1825761,
+  "views": 1827218,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "b2G-nZhV_Pw",
@@ -42,11 +42,11 @@
   "channel_title": "이슈모음집",
   "published_at": "2026-12-04T06:35:09Z",
   "duration": "PT18S",
-  "views": 878054,
+  "views": 878438,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "lFBquv77-xg",
@@ -78,11 +78,11 @@
   "channel_title": "미미미누",
   "published_at": "2026-12-04T06:00:31Z",
   "duration": "PT41S",
-  "views": 810623,
+  "views": 813350,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "4ayJyqfENPo",
@@ -93,11 +93,11 @@
   "channel_title": "스포츠디톡스",
   "published_at": "2026-12-04T23:00:31Z",
   "duration": "PT33S",
-  "views": 593448,
+  "views": 599920,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "Ks1cS8qx4BA",
@@ -108,11 +108,11 @@
   "channel_title": "준탱이",
   "published_at": "2026-12-03T19:00:29Z",
   "duration": "PT55S",
-  "views": 437975,
+  "views": 438410,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "piFaeFWtILA",
@@ -132,11 +132,11 @@
   "channel_title": "궁금칩",
   "published_at": "2026-12-05T12:00:24Z",
   "duration": "PT46S",
-  "views": 315647,
+  "views": 327402,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "7uYRLEUWEqI",
@@ -147,11 +147,11 @@
   "channel_title": "이슈모음집",
   "published_at": "2026-12-04T09:00:01Z",
   "duration": "PT17S",
-  "views": 343304,
+  "views": 346159,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "2bqBURZXdC4",
@@ -162,11 +162,11 @@
   "channel_title": "예능다락방",
   "published_at": "2026-12-04T03:03:28Z",
   "duration": "PT39S",
-  "views": 256890,
+  "views": 261611,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "vxqylKFnIWQ",
@@ -177,11 +177,26 @@
   "channel_title": "일칠오호",
   "published_at": "2026-12-04T22:17:19Z",
   "duration": "PT40S",
-  "views": 177881,
+  "views": 178065,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
+ },
+ {
+  "id": "o9yQsFrwNMY",
+  "title": "면접시간이 남자 정석준이 한일 #미미미누 #수능",
+  "description": "",
+  "tags": [],
+  "channel_id": "UC9UdBOVv_3vx0iLBnQjcVzQ",
+  "channel_title": "그린북",
+  "published_at": "2026-12-04T07:35:19Z",
+  "duration": "PT51S",
+  "views": 199331,
+  "is_shorts_page": true,
+  "prev_views": null,
+  "prev_collected_at": null,
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "Uz3_r06OoDI",
@@ -203,26 +218,11 @@
   "channel_title": "참말이여",
   "published_at": "2026-12-04T03:00:28Z",
   "duration": "PT26S",
-  "views": 200279,
+  "views": 200676,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
- },
- {
-  "id": "o9yQsFrwNMY",
-  "title": "면접시간이 남자 정석준이 한일 #미미미누 #수능",
-  "description": "",
-  "tags": [],
-  "channel_id": "UC9UdBOVv_3vx0iLBnQjcVzQ",
-  "channel_title": "그린북",
-  "published_at": "2026-12-04T07:35:19Z",
-  "duration": "PT51S",
-  "views": 196093,
-  "is_shorts_page": true,
-  "prev_views": null,
-  "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "IcvnU6g9DKU",
@@ -233,11 +233,11 @@
   "channel_title": "너만사랑해",
   "published_at": "2026-12-04T04:00:08Z",
   "duration": "PT36S",
-  "views": 178063,
+  "views": 178701,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "TfSMari-McA",
@@ -248,11 +248,11 @@
   "channel_title": "이슈모음집",
   "published_at": "2026-12-04T12:44:55Z",
   "duration": "PT29S",
-  "views": 198568,
+  "views": 199255,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "RXkUm8cTCTM",
@@ -263,11 +263,11 @@
   "channel_title": "예능다락방",
   "published_at": "2026-12-06T03:03:07Z",
   "duration": "PT37S",
-  "views": 150473,
+  "views": 154542,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "tdO3LsBtnfQ",
@@ -290,11 +290,11 @@
   "channel_title": "스텝바이쇼츠",
   "published_at": "2026-12-04T11:00:12Z",
   "duration": "PT1M14S",
-  "views": 112544,
+  "views": 112751,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "9bkkqviy3Zw",
@@ -305,11 +305,11 @@
   "channel_title": "그린북",
   "published_at": "2026-12-04T19:15:22Z",
   "duration": "PT32S",
-  "views": 96548,
+  "views": 97215,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "79XmWhSeKlM",
@@ -332,26 +332,11 @@
   "channel_title": "스텝바이쇼츠",
   "published_at": "2026-12-04T01:00:37Z",
   "duration": "PT1M28S",
-  "views": 79988,
+  "views": 80175,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
- },
- {
-  "id": "Bz60gghL_Zo",
-  "title": "상위권 학생들은 공감한다는 파란펜 필기법 #미미미누",
-  "description": "",
-  "tags": [],
-  "channel_id": "UCFjhhhV7RPHRqNY-wez2GKQ",
-  "channel_title": "스포츠디톡스",
-  "published_at": "2026-12-05T05:00:03Z",
-  "duration": "PT40S",
-  "views": 85715,
-  "is_shorts_page": true,
-  "prev_views": null,
-  "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "fndssiRll4Q",
@@ -377,11 +362,26 @@
   "channel_title": "사람마음",
   "published_at": "2026-12-04T01:30:18Z",
   "duration": "PT42S",
-  "views": 78707,
+  "views": 79016,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
+ },
+ {
+  "id": "Bz60gghL_Zo",
+  "title": "상위권 학생들은 공감한다는 파란펜 필기법 #미미미누",
+  "description": "",
+  "tags": [],
+  "channel_id": "UCFjhhhV7RPHRqNY-wez2GKQ",
+  "channel_title": "스포츠디톡스",
+  "published_at": "2026-12-05T05:00:03Z",
+  "duration": "PT40S",
+  "views": 86450,
+  "is_shorts_page": true,
+  "prev_views": null,
+  "prev_collected_at": null,
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "A7kusQJgmu8",
@@ -392,11 +392,11 @@
   "channel_title": "예능다락방",
   "published_at": "2026-12-05T23:03:33Z",
   "duration": "PT35S",
-  "views": 82795,
+  "views": 83133,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "cjNF8Jhxyn8",
@@ -407,11 +407,11 @@
   "channel_title": "상상도감",
   "published_at": "2026-12-05T10:00:21Z",
   "duration": "PT2M28S",
-  "views": 57103,
+  "views": 57306,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "DyeD0ekh8qE",
@@ -422,11 +422,11 @@
   "channel_title": "스포츠디톡스",
   "published_at": "2026-12-04T11:00:23Z",
   "duration": "PT44S",
-  "views": 62941,
+  "views": 63051,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "X7_yss0tKhg",
@@ -437,11 +437,11 @@
   "channel_title": "그린북",
   "published_at": "2026-12-03T18:18:29Z",
   "duration": "PT49S",
-  "views": 63275,
+  "views": 63557,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "5k6RkHj1OOs",
@@ -471,11 +471,11 @@
   "channel_title": "아싸이드",
   "published_at": "2026-12-05T07:00:06Z",
   "duration": "PT40S",
-  "views": 63986,
+  "views": 64112,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "jlQa2dJtV20",
@@ -489,11 +489,11 @@
   "channel_title": "예쿠르트",
   "published_at": "2026-12-05T03:00:03Z",
   "duration": "PT44S",
-  "views": 61433,
+  "views": 62070,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "wSk8C-5HeZI",
@@ -504,11 +504,11 @@
   "channel_title": "workzip",
   "published_at": "2026-12-04T06:00:11Z",
   "duration": "PT14S",
-  "views": 2834408,
+  "views": 2835316,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "KT0XJ-YUVog",
@@ -519,11 +519,11 @@
   "channel_title": "예능바다",
   "published_at": "2026-12-04T21:00:05Z",
   "duration": "PT54S",
-  "views": 232510,
+  "views": 234671,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "KjhC9ScBXuA",
@@ -534,11 +534,11 @@
   "channel_title": "Daily Lily",
   "published_at": "2026-12-05T02:00:35Z",
   "duration": "PT11S",
-  "views": 44821,
+  "views": 44966,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "19uZhQSDM9Q",
@@ -549,26 +549,11 @@
   "channel_title": "모두의 신_후기",
   "published_at": "2026-12-05T10:52:56Z",
   "duration": "PT1M",
-  "views": 38156,
+  "views": 39554,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
- },
- {
-  "id": "6rF15YiK0uA",
-  "title": "누나?!?! 누나 여기도 있어요. 불러주세요. 히데오상.",
-  "description": "마음의 준비가 안 된 또또\n\n출처 : 권또또 KWONTTOTTO\n원본 : https://www.youtube.com/watch?v=eNLf5h-6MZc\n\n#박진영 #권또또 #또볼수있을까 #쇼츠",
-  "tags": [],
-  "channel_id": "UCUvE0SFUvO9d050x3Q4kUqA",
-  "channel_title": "깔깔선별소",
-  "published_at": "2026-12-05T06:00:14Z",
-  "duration": "PT26S",
-  "views": 29194,
-  "is_shorts_page": true,
-  "prev_views": null,
-  "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "vkObdYbL4ao",
@@ -579,11 +564,26 @@
   "channel_title": "깔깔선별소",
   "published_at": "2026-12-06T07:30:16Z",
   "duration": "PT59S",
-  "views": 23574,
+  "views": 30949,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
+ },
+ {
+  "id": "6rF15YiK0uA",
+  "title": "누나?!?! 누나 여기도 있어요. 불러주세요. 히데오상.",
+  "description": "마음의 준비가 안 된 또또\n\n출처 : 권또또 KWONTTOTTO\n원본 : https://www.youtube.com/watch?v=eNLf5h-6MZc\n\n#박진영 #권또또 #또볼수있을까 #쇼츠",
+  "tags": [],
+  "channel_id": "UCUvE0SFUvO9d050x3Q4kUqA",
+  "channel_title": "깔깔선별소",
+  "published_at": "2026-12-05T06:00:14Z",
+  "duration": "PT26S",
+  "views": 29360,
+  "is_shorts_page": true,
+  "prev_views": null,
+  "prev_collected_at": null,
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "zLDHRUkcLOA",
@@ -594,11 +594,11 @@
   "channel_title": "뮤직달쏭",
   "published_at": "2026-12-04T06:00:37Z",
   "duration": "PT58S",
-  "views": 23112,
+  "views": 23208,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "QCG5ksmX1Rc",
@@ -633,11 +633,11 @@
   "channel_title": "Dremo",
   "published_at": "2026-12-06T04:02:09Z",
   "duration": "PT22S",
-  "views": 17364,
+  "views": 18899,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "2XaYRMknKXI",
@@ -648,11 +648,11 @@
   "channel_title": "Sir Felipus Sezarius",
   "published_at": "2026-12-04T23:00:07Z",
   "duration": "PT27S",
-  "views": 13190,
+  "views": 13245,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "FvGekFe9AD8",
@@ -663,11 +663,11 @@
   "channel_title": "1%라이프",
   "published_at": "2026-12-06T06:45:26Z",
   "duration": "PT20S",
-  "views": 13687,
+  "views": 14115,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "pA1gR53y9FI",
@@ -678,11 +678,11 @@
   "channel_title": "سراج MIX",
   "published_at": "2026-12-05T10:25:37Z",
   "duration": "PT2M9S",
-  "views": 11737,
+  "views": 11775,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "IGFpFKrpbw8",
@@ -693,11 +693,11 @@
   "channel_title": "7080힐링뮤직",
   "published_at": "2026-12-05T00:00:12Z",
   "duration": "PT46S",
-  "views": 9381,
+  "views": 9435,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "CmnEJOQbrjk",
@@ -713,11 +713,11 @@
   "channel_title": "JACK-6122",
   "published_at": "2026-12-04T09:30:22Z",
   "duration": "PT18S",
-  "views": 8376,
+  "views": 8387,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "Bo4y9zl5AGY",
@@ -754,11 +754,11 @@
   "channel_title": "HadesPlays",
   "published_at": "2026-12-04T10:00:32Z",
   "duration": "PT55S",
-  "views": 6249,
+  "views": 6267,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "-T1lu7ySNVk",
@@ -769,11 +769,11 @@
   "channel_title": "1분영상창고",
   "published_at": "2026-12-03T23:03:25Z",
   "duration": "PT1M",
-  "views": 7645,
+  "views": 7647,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "LUw7UHsyG2M",
@@ -784,11 +784,11 @@
   "channel_title": "팝시그널",
   "published_at": "2026-12-06T02:14:03Z",
   "duration": "PT26S",
-  "views": 45092,
+  "views": 45936,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "2x0zu3M0Pn8",
@@ -802,11 +802,11 @@
   "channel_title": "Bruh Gaming",
   "published_at": "2026-12-04T15:30:11Z",
   "duration": "PT24S",
-  "views": 7004,
+  "views": 7058,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "7Rl_-7n4hhA",
@@ -833,11 +833,11 @@
   "channel_title": "MFF Clip",
   "published_at": "2026-12-05T11:15:30Z",
   "duration": "PT54S",
-  "views": 6509,
+  "views": 6606,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "ReYKOadlcY0",
@@ -848,11 +848,11 @@
   "channel_title": "지금 그 게임",
   "published_at": "2026-12-05T10:05:05Z",
   "duration": "PT37S",
-  "views": 4979,
+  "views": 5006,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "l9CzsuoHupE",
@@ -894,11 +894,11 @@
   "channel_title": "드라마연구소TV",
   "published_at": "2026-12-05T07:00:25Z",
   "duration": "PT2M58S",
-  "views": 4501,
+  "views": 4572,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "su_nqiVHjkQ",
@@ -919,7 +919,28 @@
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
+ },
+ {
+  "id": "-1-uuyTjUaE",
+  "title": "모두가 말린 메이저행, 토네이도 노모 히데오",
+  "description": "1995년, 긴테쓰의 에이스 노모 히데오는 구단과 갈라섰습니다.\n임의은퇴 선수가 된 그는 일본 언론의 거센 비난을 받았습니다.\n\n그래도 그는 다저스와 마이너 계약을 맺었습니다.\n5월 2일, 샌프란시스코에서 메이저리그 데뷔.\n5이닝 1피안타 무실점, 삼진 7개.\n\n등을 보일 만큼 몸을 비트는 투구폼.\n사람들은 그를 '토네이도'라고 불렀습니다.\n\n그해 올스타전 선발, 탈삼진 236개로 내셔널리그 1위, 그리고 신인왕.\n그가 먼저 건넌 바다를, 수많은 일본 선수가 뒤따라 건넜습니다.\n\n여러분이 처음 본 메이저리그 일본인 투수는 누구였나요?\n\n#노모히데오 #토네이도 #다저스 #LA다저스 #메이저리그",
+  "tags": [
+   "LA다저스",
+   "노모히데오",
+   "다저스",
+   "메이저리그",
+   "토네이도"
+  ],
+  "channel_id": "UCP7cugafTajKn1Cvh5KcB9Q",
+  "channel_title": "외인구단 베이스볼",
+  "published_at": "2026-12-06T12:00:04Z",
+  "duration": "PT35S",
+  "views": 2915,
+  "is_shorts_page": true,
+  "prev_views": null,
+  "prev_collected_at": null,
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "4ZtT5sVgDWU",
@@ -952,28 +973,7 @@
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
- },
- {
-  "id": "-1-uuyTjUaE",
-  "title": "모두가 말린 메이저행, 토네이도 노모 히데오",
-  "description": "1995년, 긴테쓰의 에이스 노모 히데오는 구단과 갈라섰습니다.\n임의은퇴 선수가 된 그는 일본 언론의 거센 비난을 받았습니다.\n\n그래도 그는 다저스와 마이너 계약을 맺었습니다.\n5월 2일, 샌프란시스코에서 메이저리그 데뷔.\n5이닝 1피안타 무실점, 삼진 7개.\n\n등을 보일 만큼 몸을 비트는 투구폼.\n사람들은 그를 '토네이도'라고 불렀습니다.\n\n그해 올스타전 선발, 탈삼진 236개로 내셔널리그 1위, 그리고 신인왕.\n그가 먼저 건넌 바다를, 수많은 일본 선수가 뒤따라 건넜습니다.\n\n여러분이 처음 본 메이저리그 일본인 투수는 누구였나요?\n\n#노모히데오 #토네이도 #다저스 #LA다저스 #메이저리그",
-  "tags": [
-   "LA다저스",
-   "노모히데오",
-   "다저스",
-   "메이저리그",
-   "토네이도"
-  ],
-  "channel_id": "UCP7cugafTajKn1Cvh5KcB9Q",
-  "channel_title": "외인구단 베이스볼",
-  "published_at": "2026-12-06T12:00:04Z",
-  "duration": "PT35S",
-  "views": 2653,
-  "is_shorts_page": true,
-  "prev_views": null,
-  "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "B30wOvtGpuw",
@@ -992,11 +992,11 @@
   "channel_title": "안방극장",
   "published_at": "2026-12-05T01:33:00Z",
   "duration": "PT59S",
-  "views": 1498,
+  "views": 1502,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "Jy2RycrWliU",
@@ -1019,11 +1019,11 @@
   "channel_title": "한국의 한수",
   "published_at": "2026-12-05T22:00:34Z",
   "duration": "PT1M6S",
-  "views": 1235,
+  "views": 1234,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "XFq-9oNlbFw",
@@ -1082,11 +1082,11 @@
   "channel_title": "Ott 쇼츠",
   "published_at": "2026-12-03T22:29:30Z",
   "duration": "PT21S",
-  "views": 440357,
+  "views": 442126,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "b84FCIW90YY",
@@ -1097,11 +1097,11 @@
   "channel_title": "소소픽 이슈",
   "published_at": "2026-12-04T18:03:47Z",
   "duration": "PT40S",
-  "views": 111095,
+  "views": 112359,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "aRz9DFf-0eA",
@@ -1122,11 +1122,11 @@
   "channel_title": "어이쿠야",
   "published_at": "2026-12-04T05:00:31Z",
   "duration": "PT21S",
-  "views": 114448,
+  "views": 116052,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "D4x6naQJC-s",
@@ -1137,11 +1137,11 @@
   "channel_title": "미남모으기",
   "published_at": "2026-12-05T00:37:13Z",
   "duration": "PT16S",
-  "views": 107877,
+  "views": 108892,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "P3vTkY4BXzE",
@@ -1170,11 +1170,11 @@
   "channel_title": "미남주의",
   "published_at": "2026-12-04T01:37:53Z",
   "duration": "PT20S",
-  "views": 70755,
+  "views": 71079,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "Wcxdpdjq2Qc",
@@ -1185,11 +1185,11 @@
   "channel_title": "예먼트",
   "published_at": "2026-12-04T12:57:39Z",
   "duration": "PT10S",
-  "views": 71968,
+  "views": 72025,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "ZPgZAjHiDyQ",
@@ -1200,11 +1200,11 @@
   "channel_title": "웃는 양파",
   "published_at": "2026-12-05T03:00:14Z",
   "duration": "PT29S",
-  "views": 60017,
+  "views": 60166,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "lPCf6HLCHoU",
@@ -1215,11 +1215,11 @@
   "channel_title": "녕탱이네",
   "published_at": "2026-12-04T04:15:20Z",
   "duration": "PT16S",
-  "views": 47773,
+  "views": 47878,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "QD_Fqee_Ws8",
@@ -1230,11 +1230,11 @@
   "channel_title": "웃는 양파",
   "published_at": "2026-12-06T09:00:32Z",
   "duration": "PT18S",
-  "views": 63031,
+  "views": 78049,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "XSCkrq7xANI",
@@ -1245,11 +1245,11 @@
   "channel_title": "웃는 양파",
   "published_at": "2026-12-05T21:00:32Z",
   "duration": "PT29S",
-  "views": 53278,
+  "views": 53917,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "BUSwLmetBhI",
@@ -1260,11 +1260,11 @@
   "channel_title": "녕탱이네",
   "published_at": "2026-12-05T21:00:23Z",
   "duration": "PT16S",
-  "views": 43192,
+  "views": 44332,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "SrlHq_Y1CCQ",
@@ -1275,11 +1275,11 @@
   "channel_title": "녕탱이네",
   "published_at": "2026-12-05T04:20:09Z",
   "duration": "PT28S",
-  "views": 45030,
+  "views": 45395,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "ONhWLcepkUI",
@@ -1290,11 +1290,11 @@
   "channel_title": "웃는 양파",
   "published_at": "2026-12-05T09:00:39Z",
   "duration": "PT29S",
-  "views": 32735,
+  "views": 32907,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "tTCWMm3KrNs",
@@ -1305,26 +1305,11 @@
   "channel_title": "웃는 양파",
   "published_at": "2026-12-06T03:00:10Z",
   "duration": "PT21S",
-  "views": 31141,
+  "views": 32609,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
- },
- {
-  "id": "OfpqG2d_uC8",
-  "title": "귀여운거 또 들고왔네😆포토이즘 내줘요 유퀴즈😘 #박진영 #got7 #갓세븐진영 #jinyoung #유퀴즈온더블럭",
-  "description": "",
-  "tags": [],
-  "channel_id": "UCVvAM2kikyTKhXbWk0j7K5w",
-  "channel_title": "녕바라기",
-  "published_at": "2026-12-04T01:46:24Z",
-  "duration": "PT18S",
-  "views": 25032,
-  "is_shorts_page": true,
-  "prev_views": null,
-  "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "fDq5ETBciF0",
@@ -1348,11 +1333,26 @@
   "channel_title": "스타뒷주머니",
   "published_at": "2026-12-06T04:00:40Z",
   "duration": "PT35S",
-  "views": 22521,
+  "views": 24111,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
+ },
+ {
+  "id": "OfpqG2d_uC8",
+  "title": "귀여운거 또 들고왔네😆포토이즘 내줘요 유퀴즈😘 #박진영 #got7 #갓세븐진영 #jinyoung #유퀴즈온더블럭",
+  "description": "",
+  "tags": [],
+  "channel_id": "UCVvAM2kikyTKhXbWk0j7K5w",
+  "channel_title": "녕바라기",
+  "published_at": "2026-12-04T01:46:24Z",
+  "duration": "PT18S",
+  "views": 25057,
+  "is_shorts_page": true,
+  "prev_views": null,
+  "prev_collected_at": null,
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "9MEJB5BYR4E",
@@ -1376,11 +1376,11 @@
   "channel_title": "미남케미",
   "published_at": "2026-12-04T11:14:00Z",
   "duration": "PT18S",
-  "views": 20046,
+  "views": 20072,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "WVg3S_9glsk",
@@ -1391,11 +1391,11 @@
   "channel_title": "눈동자",
   "published_at": "2026-12-05T01:14:17Z",
   "duration": "PT11S",
-  "views": 21508,
+  "views": 21803,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "w4HBVmPbMvY",
@@ -1418,66 +1418,11 @@
   "channel_title": "취향수집",
   "published_at": "2026-12-05T15:53:00Z",
   "duration": "PT1M3S",
-  "views": 18458,
+  "views": 18584,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
- },
- {
-  "id": "L-WmAFvYNmI",
-  "title": "난 괜찮지 않아🎵  녹는다 녹아🫠🧡#박진영 #갓세븐진영 #got7진영 #jinyoung #got7",
-  "description": "",
-  "tags": [],
-  "channel_id": "UCVvAM2kikyTKhXbWk0j7K5w",
-  "channel_title": "녕바라기",
-  "published_at": "2026-12-04T09:12:41Z",
-  "duration": "PT46S",
-  "views": 16092,
-  "is_shorts_page": true,
-  "prev_views": null,
-  "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
- },
- {
-  "id": "gq7SRbtQazg",
-  "title": "K군인 제대로 보여준 갓세븐ㅋㅋ",
-  "description": "갓세븐 진영이 군복 입고 춘 직캠, 콘서트 때보다 더 열심히 췄다는 얘기가 있어요. 본인도 '냉장고를 부탁해'에서 멤버들한테 연락이 왔다고 털어놨거든요. 가수 때보다 군인일 때 왜 더 열심히 하냐고요.\n\n이유는 생각보다 단순했어요. 군인이 된 자기를 보러 와 준 팬들이 고마워서요. 그 마음으로 춘 직캠은 군인 직캠 중에서도 손꼽히게 많이 본 영상이 됐어요.\n\n근데 진영은 원래 이렇게 살던 사람이에요. 어릴 때부터 연습생으로 달렸고, 드라마 '드림하이2'로 배우 데뷔, JB와 'JJ Project'로 가수 데뷔, 그리고 갓세븐으로 또 데뷔했어요. 데뷔만 세 번이요. 지금은 tvN '100일의 거짓말'에서 배우로도 제대로 자리 잡는 중이고요.\n\n#갓세븐 #GOT7 #진영 #박진영 #갓세븐진영 #군인직캠 #지상군페스티벌 #JJProject #100일의거짓말 #케이팝데뷔이야기\n\n케이팝 스타들의 뒷이야기가 궁금하다면 구독과 좋아요로 함께해 주세요.",
-  "tags": [
-   "갓세븐 진영",
-   "진영",
-   "박진영",
-   "GOT7 JINYOUNG",
-   "갓세븐",
-   "GOT7",
-   "진영 군인",
-   "진영 군대",
-   "진영 군인 직캠",
-   "갓세븐 진영 군인",
-   "진영 지상군페스티벌",
-   "지상군페스티벌 직캠",
-   "군인 직캠",
-   "진영 Super Shy",
-   "진영 냉장고를 부탁해",
-   "진영 데뷔",
-   "진영 데뷔 세 번",
-   "JJ Project",
-   "JJ 프로젝트",
-   "진영 드림하이2",
-   "갓세븐 데뷔",
-   "박진영 100일의 거짓말",
-   "100일의 거짓말",
-   "케이팝 데뷔 비하인드"
-  ],
-  "channel_id": "UCArzMDwPvFr2B6_4Sg8kF2Q",
-  "channel_title": "KPOP팬다모여라",
-  "published_at": "2026-12-04T07:00:07Z",
-  "duration": "PT37S",
-  "views": 13594,
-  "is_shorts_page": true,
-  "prev_views": null,
-  "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "ah2YQI54d4k",
@@ -1542,11 +1487,66 @@
   "channel_title": "나나나픽",
   "published_at": "2026-12-04T16:29:24Z",
   "duration": "PT52S",
-  "views": 15170,
+  "views": 15281,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
+ },
+ {
+  "id": "L-WmAFvYNmI",
+  "title": "난 괜찮지 않아🎵  녹는다 녹아🫠🧡#박진영 #갓세븐진영 #got7진영 #jinyoung #got7",
+  "description": "",
+  "tags": [],
+  "channel_id": "UCVvAM2kikyTKhXbWk0j7K5w",
+  "channel_title": "녕바라기",
+  "published_at": "2026-12-04T09:12:41Z",
+  "duration": "PT46S",
+  "views": 16108,
+  "is_shorts_page": true,
+  "prev_views": null,
+  "prev_collected_at": null,
+  "collected_at": "2026-12-06T15:42:02.317290Z"
+ },
+ {
+  "id": "gq7SRbtQazg",
+  "title": "K군인 제대로 보여준 갓세븐ㅋㅋ",
+  "description": "갓세븐 진영이 군복 입고 춘 직캠, 콘서트 때보다 더 열심히 췄다는 얘기가 있어요. 본인도 '냉장고를 부탁해'에서 멤버들한테 연락이 왔다고 털어놨거든요. 가수 때보다 군인일 때 왜 더 열심히 하냐고요.\n\n이유는 생각보다 단순했어요. 군인이 된 자기를 보러 와 준 팬들이 고마워서요. 그 마음으로 춘 직캠은 군인 직캠 중에서도 손꼽히게 많이 본 영상이 됐어요.\n\n근데 진영은 원래 이렇게 살던 사람이에요. 어릴 때부터 연습생으로 달렸고, 드라마 '드림하이2'로 배우 데뷔, JB와 'JJ Project'로 가수 데뷔, 그리고 갓세븐으로 또 데뷔했어요. 데뷔만 세 번이요. 지금은 tvN '100일의 거짓말'에서 배우로도 제대로 자리 잡는 중이고요.\n\n#갓세븐 #GOT7 #진영 #박진영 #갓세븐진영 #군인직캠 #지상군페스티벌 #JJProject #100일의거짓말 #케이팝데뷔이야기\n\n케이팝 스타들의 뒷이야기가 궁금하다면 구독과 좋아요로 함께해 주세요.",
+  "tags": [
+   "갓세븐 진영",
+   "진영",
+   "박진영",
+   "GOT7 JINYOUNG",
+   "갓세븐",
+   "GOT7",
+   "진영 군인",
+   "진영 군대",
+   "진영 군인 직캠",
+   "갓세븐 진영 군인",
+   "진영 지상군페스티벌",
+   "지상군페스티벌 직캠",
+   "군인 직캠",
+   "진영 Super Shy",
+   "진영 냉장고를 부탁해",
+   "진영 데뷔",
+   "진영 데뷔 세 번",
+   "JJ Project",
+   "JJ 프로젝트",
+   "진영 드림하이2",
+   "갓세븐 데뷔",
+   "박진영 100일의 거짓말",
+   "100일의 거짓말",
+   "케이팝 데뷔 비하인드"
+  ],
+  "channel_id": "UCArzMDwPvFr2B6_4Sg8kF2Q",
+  "channel_title": "KPOP팬다모여라",
+  "published_at": "2026-12-04T07:00:07Z",
+  "duration": "PT37S",
+  "views": 13634,
+  "is_shorts_page": true,
+  "prev_views": null,
+  "prev_collected_at": null,
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "N4wnGp5v8mg",
@@ -1573,11 +1573,11 @@
   "channel_title": "미남케미",
   "published_at": "2026-12-04T02:26:26Z",
   "duration": "PT17S",
-  "views": 14907,
+  "views": 14976,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "Dq99SuTA3dw",
@@ -1588,11 +1588,11 @@
   "channel_title": "모닝",
   "published_at": "2026-12-05T14:35:42Z",
   "duration": "PT19S",
-  "views": 13581,
+  "views": 13876,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "YkENluf-LuA",
@@ -1603,11 +1603,11 @@
   "channel_title": "미남 백과 사전",
   "published_at": "2026-12-04T19:45:03Z",
   "duration": "PT16S",
-  "views": 997483,
+  "views": 1004722,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "GUojJUwsPGs",
@@ -1618,11 +1618,11 @@
   "channel_title": "오마이갓스토리",
   "published_at": "2026-12-05T00:00:33Z",
   "duration": "PT58S",
-  "views": 256163,
+  "views": 261048,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "4vj12W7NRuA",
@@ -1653,11 +1653,11 @@
   "channel_title": "하이타치",
   "published_at": "2026-12-05T09:00:23Z",
   "duration": "PT1M1S",
-  "views": 205499,
+  "views": 210114,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "_5U85xt94Nk",
@@ -1668,11 +1668,11 @@
   "channel_title": "미남미녀아카이빙",
   "published_at": "2026-12-04T07:20:07Z",
   "duration": "PT13S",
-  "views": 176225,
+  "views": 176399,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "EkA2ifKSja8",
@@ -1683,11 +1683,11 @@
   "channel_title": "녕탱이네",
   "published_at": "2026-12-04T23:18:06Z",
   "duration": "PT24S",
-  "views": 110971,
+  "views": 112090,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "8XO3apazfCE",
@@ -1698,11 +1698,11 @@
   "channel_title": "icecafelatteplz",
   "published_at": "2026-12-04T11:53:42Z",
   "duration": "PT18S",
-  "views": 89945,
+  "views": 90007,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "1K-cDmKeUr4",
@@ -1713,11 +1713,11 @@
   "channel_title": "Story Point",
   "published_at": "2026-12-04T08:30:13Z",
   "duration": "PT13S",
-  "views": 86387,
+  "views": 86686,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "-C8_vmn-WJA",
@@ -1728,11 +1728,11 @@
   "channel_title": "벨아 BELLAH",
   "published_at": "2026-12-05T09:45:19Z",
   "duration": "PT29S",
-  "views": 74955,
+  "views": 75586,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "McFyJ8-OvjI",
@@ -1743,11 +1743,11 @@
   "channel_title": "녕탱이네",
   "published_at": "2026-12-05T09:04:19Z",
   "duration": "PT19S",
-  "views": 62349,
+  "views": 63004,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "8fizCYY9GII",
@@ -1764,11 +1764,11 @@
   "channel_title": "파란파랑",
   "published_at": "2026-12-03T22:10:38Z",
   "duration": "PT14S",
-  "views": 67172,
+  "views": 67339,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "zS2HD1Nn0XU",
@@ -1790,11 +1790,11 @@
   "channel_title": "STAR한수위",
   "published_at": "2026-12-04T08:13:14Z",
   "duration": "PT1M",
-  "views": 52404,
+  "views": 52599,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "fUvXM_RLNP4",
@@ -1805,11 +1805,11 @@
   "channel_title": "팝시그널",
   "published_at": "2026-12-04T00:00:34Z",
   "duration": "PT32S",
-  "views": 44753,
+  "views": 44866,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "of7hrCBRz90",
@@ -1820,11 +1820,11 @@
   "channel_title": "요즘미감",
   "published_at": "2026-12-05T09:00:03Z",
   "duration": "PT25S",
-  "views": 48101,
+  "views": 48525,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "yHkgZPgn-zs",
@@ -1838,11 +1838,11 @@
   "channel_title": "랭커루",
   "published_at": "2026-12-04T08:00:22Z",
   "duration": "PT2M52S",
-  "views": 732969,
+  "views": 735328,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "io3UVKDIUA0",
@@ -1853,11 +1853,11 @@
   "channel_title": "어쩌면",
   "published_at": "2026-12-05T09:00:18Z",
   "duration": "PT42S",
-  "views": 299087,
+  "views": 303872,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "q37ZsW2PviI",
@@ -1868,11 +1868,11 @@
   "channel_title": "아이돌핀",
   "published_at": "2026-12-05T03:00:00Z",
   "duration": "PT37S",
-  "views": 145805,
+  "views": 147152,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "vRO25z68QoY",
@@ -1936,11 +1936,11 @@
   "channel_title": "달에간토끼",
   "published_at": "2026-12-04T08:08:58Z",
   "duration": "PT2M17S",
-  "views": 103120,
+  "views": 103255,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "WksHp9dkW_c",
@@ -1951,11 +1951,11 @@
   "channel_title": "내취향어떤데",
   "published_at": "2026-12-04T23:00:39Z",
   "duration": "PT2M50S",
-  "views": 66911,
+  "views": 67122,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "UtQsL4PXkUk",
@@ -1985,11 +1985,11 @@
   "channel_title": "데이톤바이브",
   "published_at": "2026-12-03T22:30:35Z",
   "duration": "PT59S",
-  "views": 81543,
+  "views": 81746,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "gE0wwJD2v2A",
@@ -2000,11 +2000,11 @@
   "channel_title": "아이돌핀",
   "published_at": "2026-12-05T00:00:16Z",
   "duration": "PT39S",
-  "views": 79453,
+  "views": 79664,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "K3u8LPxdObQ",
@@ -2015,11 +2015,11 @@
   "channel_title": "1분쉼표",
   "published_at": "2026-12-05T12:53:19Z",
   "duration": "PT28S",
-  "views": 76134,
+  "views": 77279,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "uvp4INj2Al8",
@@ -2042,11 +2042,11 @@
   "channel_title": "데이톤바이브",
   "published_at": "2026-12-05T07:30:36Z",
   "duration": "PT54S",
-  "views": 68456,
+  "views": 70612,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "LG40FU9GPVg",
@@ -2064,11 +2064,11 @@
   "channel_title": "IDOL_LOG",
   "published_at": "2026-12-04T00:00:10Z",
   "duration": "PT39S",
-  "views": 65218,
+  "views": 65257,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "sdZ4k-DX19s",
@@ -2088,11 +2088,11 @@
   "channel_title": "낭만온",
   "published_at": "2026-12-04T09:20:34Z",
   "duration": "PT59S",
-  "views": 52730,
+  "views": 52904,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "Khc7cYDAXnY",
@@ -2103,26 +2103,11 @@
   "channel_title": "펀펀살롱",
   "published_at": "2026-12-04T11:00:28Z",
   "duration": "PT56S",
-  "views": 44109,
+  "views": 44371,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
- },
- {
-  "id": "PwJ2ufH9jbY",
-  "title": "투컷한테 잡도리 당하는 곽진언 #예능",
-  "description": "#투컷 #곽진언 #타블로 #존박 #미쓰라 #디스랩 #에픽하이",
-  "tags": [],
-  "channel_id": "UCPFySQbYwNBsktEz4pccDUw",
-  "channel_title": "주드롭",
-  "published_at": "2026-12-03T21:00:10Z",
-  "duration": "PT30S",
-  "views": 54972,
-  "is_shorts_page": true,
-  "prev_views": null,
-  "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "CJJgRFDxe9o",
@@ -2133,11 +2118,11 @@
   "channel_title": "음악편지",
   "published_at": "2026-12-04T08:00:15Z",
   "duration": "PT41S",
-  "views": 47776,
+  "views": 47974,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "XLeEFgu4u1s",
@@ -2148,11 +2133,11 @@
   "channel_title": "1분멍뭉미",
   "published_at": "2026-12-04T08:42:10Z",
   "duration": "PT59S",
-  "views": 46117,
+  "views": 46322,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "pU4twgE0190",
@@ -2163,11 +2148,11 @@
   "channel_title": "거꾸로구",
   "published_at": "2026-12-05T22:00:09Z",
   "duration": "PT2M47S",
-  "views": 35786,
+  "views": 36043,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "L_VvsIZSa7Y",
@@ -2186,11 +2171,11 @@
   "channel_title": "아웃프레임",
   "published_at": "2026-12-03T16:13:57Z",
   "duration": "PT2M59S",
-  "views": 37568,
+  "views": 37597,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "2wn9Tbvkq6o",
@@ -2201,11 +2186,11 @@
   "channel_title": "오감만족",
   "published_at": "2026-12-04T13:59:19Z",
   "duration": "PT39S",
-  "views": 35971,
+  "views": 35972,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "NGUQ4ns5HBM",
@@ -2216,56 +2201,11 @@
   "channel_title": "서바이벌 중독자",
   "published_at": "2026-12-03T16:37:03Z",
   "duration": "PT37S",
-  "views": 38714,
+  "views": 38799,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
- },
- {
-  "id": "AN_EAbV_Rbo",
-  "title": "존박 VS 투컷 디스곡을 논하면 생기는 일",
-  "description": "",
-  "tags": [],
-  "channel_id": "UCYVAHF5X3NjsWvahjOmRw0w",
-  "channel_title": "킬링파트",
-  "published_at": "2026-12-03T15:24:13Z",
-  "duration": "PT2M19S",
-  "views": 31901,
-  "is_shorts_page": true,
-  "prev_views": null,
-  "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
- },
- {
-  "id": "a_GMV06NC_g",
-  "title": "존박 맥도날드랩 들은 투컷 예상 반응 ㅋㅋ #에픽하이 #투컷 #존박",
-  "description": "",
-  "tags": [],
-  "channel_id": "UC9dAFsGTxRwkuTe5OrE97RQ",
-  "channel_title": "뮤맥하",
-  "published_at": "2026-12-04T11:49:24Z",
-  "duration": "PT12S",
-  "views": 39857,
-  "is_shorts_page": true,
-  "prev_views": null,
-  "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
- },
- {
-  "id": "xQqQklswmSg",
-  "title": "존박에게 디스곡 상대로 투컷 추천한 래퍼",
-  "description": "#shorts #존박 #투컷 #타블로 #에픽하이",
-  "tags": [],
-  "channel_id": "UCDExChOoUrCRplX-3U-jKHA",
-  "channel_title": "최고의장면1분",
-  "published_at": "2026-12-04T04:12:27Z",
-  "duration": "PT29S",
-  "views": 36012,
-  "is_shorts_page": true,
-  "prev_views": null,
-  "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "sLRwLZ4aO00",
@@ -2279,11 +2219,41 @@
   "channel_title": "랭커루",
   "published_at": "2026-12-06T08:10:39Z",
   "duration": "PT1M42S",
-  "views": 25751,
+  "views": 27734,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
+ },
+ {
+  "id": "a_GMV06NC_g",
+  "title": "존박 맥도날드랩 들은 투컷 예상 반응 ㅋㅋ #에픽하이 #투컷 #존박",
+  "description": "",
+  "tags": [],
+  "channel_id": "UC9dAFsGTxRwkuTe5OrE97RQ",
+  "channel_title": "뮤맥하",
+  "published_at": "2026-12-04T11:49:24Z",
+  "duration": "PT12S",
+  "views": 39914,
+  "is_shorts_page": true,
+  "prev_views": null,
+  "prev_collected_at": null,
+  "collected_at": "2026-12-06T15:42:02.317290Z"
+ },
+ {
+  "id": "xQqQklswmSg",
+  "title": "존박에게 디스곡 상대로 투컷 추천한 래퍼",
+  "description": "#shorts #존박 #투컷 #타블로 #에픽하이",
+  "tags": [],
+  "channel_id": "UCDExChOoUrCRplX-3U-jKHA",
+  "channel_title": "최고의장면1분",
+  "published_at": "2026-12-04T04:12:27Z",
+  "duration": "PT29S",
+  "views": 36170,
+  "is_shorts_page": true,
+  "prev_views": null,
+  "prev_collected_at": null,
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "Tmg8923macE",
@@ -2294,11 +2264,50 @@
   "channel_title": "떠먹여주는명장면",
   "published_at": "2026-12-05T07:00:04Z",
   "duration": "PT33S",
-  "views": 32011,
+  "views": 32117,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
+ },
+ {
+  "id": "lprIYUPLMdo",
+  "title": "존박 랩 직관하며 행복한 타블로 미쓰라 #존박 #투컷 #타블로 #미쓰라 #곽진언 #에픽하이 풀영상은 에픽하이 채널에서 시청하세요🫶",
+  "description": "",
+  "tags": [],
+  "channel_id": "UCYyctUWxpdM_58F9YnYcutA",
+  "channel_title": "누나‘s Pick (누나스픽)",
+  "published_at": "2026-12-04T08:03:22Z",
+  "duration": "PT58S",
+  "views": 34872,
+  "is_shorts_page": true,
+  "prev_views": null,
+  "prev_collected_at": null,
+  "collected_at": "2026-12-06T15:42:02.317290Z"
+ },
+ {
+  "id": "ezPQhe-BLEs",
+  "title": "투컷 디스는 존박이 했는데 타블로가 제일 신남  #유머 #존박 #에픽하이 #투컷",
+  "description": "투컷 디스는 존박이 했는데 타블로가 제일 신남\n\n설명글\n존박이 투컷에게 조심스레 묻습니다. “기분이 좀 많이 상하셨나요” 투컷은 “기분이 좋아야 돼 내가” 하고 받아치는데, 옆에선 타블로가 벌써 팝콘을 집어 듭니다.\n\n“나 옛날에 어벤져스 볼 때도 팝콘 이렇게 빨리 안 먹었거든.” 디스한 사람과 디스당한 사람이 마주 앉은 자리에서 제일 신난 건 구경 온 같은 팀 형입니다.\n\n#존박 #투컷 #타블로 #에픽하이 #에픽카세 #디스랩",
+  "tags": [
+   "타블로",
+   "투컷 디스",
+   "존박",
+   "에픽하이",
+   "에픽카세",
+   "디스랩",
+   "곽진언",
+   "투컷"
+  ],
+  "channel_id": "UCSbsVNjEotC8CTvU-rNXV3g",
+  "channel_title": "펀잘",
+  "published_at": "2026-12-04T23:00:37Z",
+  "duration": "PT1M56S",
+  "views": 23173,
+  "is_shorts_page": true,
+  "prev_views": null,
+  "prev_collected_at": null,
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "y3h9BybWdwk",
@@ -2309,11 +2318,11 @@
   "channel_title": "whale music 웨일 뮤직",
   "published_at": "2026-12-06T03:22:02Z",
   "duration": "PT2M56S",
-  "views": 661,
+  "views": 766,
   "is_shorts_page": false,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "zz5Ed59x_yU",
@@ -2324,11 +2333,11 @@
   "channel_title": "인생잼",
   "published_at": "2026-12-05T08:07:19Z",
   "duration": "PT19S",
-  "views": 267983,
+  "views": 270236,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "IK85iFDomtQ",
@@ -2339,11 +2348,11 @@
   "channel_title": "숏숭이",
   "published_at": "2026-12-05T03:07:38Z",
   "duration": "PT39S",
-  "views": 48576,
+  "views": 48885,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "kxigZDZ-3Kk",
@@ -2354,11 +2363,11 @@
   "channel_title": "희희언니",
   "published_at": "2026-12-04T10:02:09Z",
   "duration": "PT12S",
-  "views": 33402,
+  "views": 33448,
   "is_shorts_page": true,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "Ago_x63slcY",
@@ -2392,11 +2401,11 @@
   "channel_title": "강북구",
   "published_at": "2026-12-04T09:00:18Z",
   "duration": "PT1M28S",
-  "views": 49922,
+  "views": 50198,
   "is_shorts_page": false,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  },
  {
   "id": "BPi9j-lhiFU",
@@ -2438,10 +2447,10 @@
   "channel_title": "The Clumsy White Bear",
   "published_at": "2026-12-05T07:48:37Z",
   "duration": "PT2M32S",
-  "views": 1442,
+  "views": 1519,
   "is_shorts_page": false,
   "prev_views": null,
   "prev_collected_at": null,
-  "collected_at": "2026-12-06T15:19:08.249554Z"
+  "collected_at": "2026-12-06T15:42:02.317290Z"
  }
 ]
