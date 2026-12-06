@@ -17,8 +17,8 @@ KST = timezone(timedelta(hours=9))
 e = html.escape
 
 CSS = """
-:root{--bg:#f6f6f4;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--line:#e4e4df;--acc:#d9381e}
-@media(prefers-color-scheme:dark){:root{--bg:#151514;--fg:#f0f0ec;--mut:#a0a09a;--card:#1f1f1d;--line:#32322f}}
+:root{--bg:#f6f6f4;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--line:#e4e4df;--acc:#b82a14}
+@media(prefers-color-scheme:dark){:root{--bg:#151514;--fg:#f0f0ec;--mut:#a0a09a;--card:#1f1f1d;--line:#32322f;--acc:#ff7a5c}}
 *{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,"Noto Sans KR",sans-serif;background:var(--bg);color:var(--fg)}
 main{max-width:880px;margin:0 auto;padding:24px 16px 60px}a{color:inherit;text-decoration:none}
 h1{margin:0 0 4px;font-size:24px}h2{font-size:18px;margin:28px 0 10px}.sub{color:var(--mut);font-size:13px}
@@ -26,7 +26,7 @@ h1{margin:0 0 4px;font-size:24px}h2{font-size:18px;margin:28px 0 10px}.sub{color
 .banner{background:#fff4d6;color:#5c4400;border:1px solid #ecd48a;border-radius:8px;padding:10px 12px;margin:14px 0;font-size:13px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
 .kw{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;transition:.15s}
-.kw:hover{border-color:var(--acc);transform:translateY(-2px)}.kw h3{margin:0 0 6px;font-size:20px}
+.kw:hover{border-color:var(--acc);transform:translateY(-2px)}.kw h2{margin:0 0 6px;font-size:20px}
 .kw .n{font-size:13px;color:var(--mut)}.kw .t{margin-top:12px;font-size:13px;border-top:1px solid var(--line);padding-top:10px}
 .kw .go{margin-top:10px;color:var(--acc);font-size:13px;font-weight:600}
 .day{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px}
@@ -41,7 +41,7 @@ h3.v{margin:0;font-size:15px;line-height:1.35}.meta{margin:2px 0 4px;font-size:1
 .b.ok{background:#e3f4e6;color:#1b5e2a;border-color:#bfe2c5}.b.warn{background:#eef0f3;color:#44515f}.b.review{background:#fde8e4;color:#8a2412;border-color:#f3c2b9}
 ol{list-style:none;padding:0;margin:0;columns:2;gap:12px}ol li{padding:6px 0;border-bottom:1px solid var(--line);break-inside:avoid}
 ol li span{display:inline-block;width:24px;color:var(--acc);font-weight:700}ol li em{float:right;color:var(--mut);font-style:normal;font-size:12px;margin-right:8px}
-.kwbox h2{font-size:15px;margin:16px 0 6px}.kwbox ol{columns:1}.empty{color:var(--mut)}.foot{margin-top:32px;color:var(--mut);font-size:12px}
+.kwbox h3{font-size:15px;margin:16px 0 6px}.kwbox ol{columns:1}.empty{color:var(--mut)}.foot{margin-top:32px;color:var(--mut);font-size:12px}
 .nav{display:flex;justify-content:space-between;margin-top:20px;font-size:14px}.nav a{color:var(--acc)}
 @media(max-width:640px){.grid{grid-template-columns:1fr}.card{grid-template-columns:24px 1fr auto}.thumb{display:none}ol{columns:1}}
 """
@@ -155,9 +155,9 @@ def main():
     cards = ""
     for p in cfg["people"]:
         d, n, top, kws = summary[p["id"]][0]
-        cards += (f'<div class="kwbox"><a class="kw" href="{p["id"]}.html"><h3>{e(p["name"])}</h3><div class="n">최근 리포트 {d} · 영상 {n}건</div>'
+        cards += (f'<div class="kwbox"><a class="kw" href="{p["id"]}.html"><h2>{e(p["name"])}</h2><div class="n">최근 리포트 {d} · 영상 {n}건</div>'
                   f'<div class="t">{("🔥 " + e(top["title"][:34])) if top else "해당 영상 없음"}</div><div class="go">일별 리포트 보기 →</div></a>'
-                  f'<h2>연관 검색어 <span class="sub">Top 10</span></h2>'
+                  f'<h3>연관 검색어 <span class="sub">Top 10</span></h3>'
                   + (f'<ol>{kw_list(kws)}</ol>' if kws else '<p class="empty">키워드 없음</p>') + '</div>')
     body = (f'<h1>숏폼 트렌드 모니터</h1><div class="sub">한국 · 쇼츠 {cfg["short_max_seconds"]}초 이하 · 매일 1회 업데이트</div>'
             f'<div class="grid">{cards}</div>')
