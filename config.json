@@ -5,6 +5,7 @@
   "people": [
     {
       "id": "mimimiNu",
+      "keyword_exclude": ["미미미누"],
       "name": "미미미누",
       "aliases": [
         "미미미누"
@@ -16,6 +17,8 @@
     },
     {
       "id": "jinyoung",
+      "keyword_exclude": ["ParkJinyoung", "Park Jinyoung", "Jinyoung", "박진영", "진영", "갓세븐", "GOT7", "갓7"],
+      "keyword_phrases": {"100일의 거짓말": ["100일의 거짓말", "100일의거짓말"]},
       "name": "진영 (갓세븐)",
       "aliases": [
         "히데오",
@@ -53,6 +56,8 @@
     },
     {
       "id": "johnpark",
+      "keyword_exclude": ["존박", "John Park", "JohnPark"],
+      "keyword_phrases": {"디스곡·디스랩": ["디스랩", "디스곡"]},
       "name": "존박",
       "aliases": [
         "존박",

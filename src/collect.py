@@ -14,6 +14,7 @@ KST = timezone(timedelta(hours=9))
 API = "https://www.googleapis.com/youtube/v3/"
 cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 LOOKBACK_HOURS = 72          # 검색 대상: 최근 N시간 업로드
+TREND_CATEGORY = "24"        # YouTube 카테고리: 엔터테인먼트
 MAX_SEARCH_CALLS = 20        # search.list 호출 상한 (20 × 100 = 2,000 units)
 quota = {"units": 0, "search_calls": 0}
 
@@ -86,6 +87,27 @@ def latest_prev_snapshot(today_name):
     files = sorted(f for f in (ROOT / "data").glob("20*.json") if f.stem < today_name)
     return (json.loads(files[-1].read_text(encoding="utf-8")), files[-1]) if files else ([], None)
 
+def collect_trend(now, today):
+    """YouTube 인기 차트(한국·엔터테인먼트)의 쇼츠. 인물과 무관한 전체 흐름용. 결과: data/trend/YYYY-MM-DD.json"""
+    folder = ROOT / "data" / "trend"
+    files = sorted(f for f in folder.glob("20*.json") if f.stem < today)
+    prev = {v["id"]: v for v in json.loads(files[-1].read_text(encoding="utf-8"))} if files else {}
+    d = api_get("videos", {"part": "id", "chart": "mostPopular", "regionCode": cfg["region"],
+                           "videoCategoryId": TREND_CATEGORY, "maxResults": 50}, 1)
+    out = []
+    for v in fetch_videos([i["id"] for i in d.get("items", [])]).values():
+        if not is_short_by_duration(v["duration"], cfg["short_max_seconds"]):
+            continue
+        old = prev.get(v["id"])
+        v["is_shorts_page"] = bool(is_shorts_page(v["id"]))
+        v["prev_views"] = old["views"] if old else None
+        v["prev_collected_at"] = old.get("collected_at") if old else None
+        v["collected_at"] = now.isoformat().replace("+00:00", "Z")
+        out.append(v)
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / f"{today}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"전체 인기 쇼츠 저장: {len(out)}개")
+
 def main():
     now = datetime.now(timezone.utc)
     today = now.astimezone(KST).strftime("%Y-%m-%d")
@@ -122,6 +144,14 @@ def main():
     path = ROOT / "data" / f"{today}.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"저장: {path} ({len(out)}개, 쇼츠 확인 {sum(v['is_shorts_page'] for v in out)}개) · 쿼터 약 {quota['units']} units")
+    try:
+        collect_trend(now, today)
+    except SystemExit as ex:               # 인기 차트 실패가 인물 수집 결과를 버리게 하지 않음
+        print(f"전체 인기 쇼츠 수집 실패: {ex}")
 
 if __name__ == "__main__":
-    main()
+    if "--trend-only" in sys.argv:
+        t = datetime.now(timezone.utc)
+        collect_trend(t, t.astimezone(KST).strftime("%Y-%m-%d"))
+    else:
+        main()

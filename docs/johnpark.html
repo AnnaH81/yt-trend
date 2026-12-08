@@ -23,7 +23,8 @@ h2{font-size:1.125rem;margin:32px 0 12px;letter-spacing:-.01em}
 .lead{display:grid;grid-template-columns:54px minmax(0,1fr);gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .lead:hover .lv{color:var(--acc)}.lt{display:block;font-size:.75rem;color:var(--acc);font-weight:700;margin-bottom:2px}
 .lv{font-size:.875rem;line-height:1.4;font-weight:600;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;transition:color .15s}
-.kwbox h3{font-size:.875rem;margin:18px 0 4px}
+.kwbox h3{font-size:.875rem;margin:18px 0 0}.kwbox h3+.n{margin:0 0 4px;font-size:.75rem}
+.lead+.lead{border-top:0}.note{margin:-8px 0 12px}
 .go{display:inline-block;margin-top:14px;color:var(--acc);font-size:.8125rem;font-weight:700;text-underline-offset:3px}.go:hover{text-decoration:underline}
 ol{list-style:none;padding:0;margin:0;font-variant-numeric:tabular-nums}
 ol li{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line);font-size:.875rem}
@@ -44,7 +45,33 @@ h3.v a:hover{text-decoration:underline;text-underline-offset:3px;color:var(--acc
 .b.review{background:var(--rev-bg);color:var(--rev-fg)}.b.warn{background:var(--wide-bg);color:var(--wide-fg)}
 .empty{color:var(--mut)}.foot{margin-top:36px;color:var(--mut);font-size:.75rem;line-height:1.6}
 .nav{display:flex;justify-content:space-between;margin-top:24px;font-size:.875rem}.nav a{color:var(--acc);font-weight:600}
-@media(max-width:900px){.grid{grid-template-columns:1fr}}
+/* 메인: 인물 카드와 인기 차트가 데스크톱 한 화면에 들어오도록 압축 */
+main.wide{max-width:1180px;padding:14px 16px 32px}
+.wide h1{font-size:1.375rem;display:inline-block;margin:0 12px 0 0}.wide h1+.sub{display:inline-block}
+.wide .grid{margin-top:8px;gap:12px}.wide .kwbox{padding:10px 12px 8px}
+.wide .kwbox h2{display:inline;font-size:1rem}.wide .kwbox>.n{display:inline;margin-left:8px;font-size:.75rem}
+.wide .lead{grid-template-columns:27px minmax(0,1fr);gap:8px;padding:5px 0}.wide .kwbox>.n+.lead{margin-top:6px}
+.wide .lead .thumb{width:27px;height:48px;border-radius:4px}
+.wide .lt{margin:0;line-height:1.3}.wide .lv{font-size:.8125rem;line-height:1.35;-webkit-line-clamp:2}
+.wide .kwbox h3{display:inline-block;margin:6px 6px 0 0;font-size:.8125rem}.wide .kwbox h3+.n{display:inline;font-size:.6875rem}
+.wide ol{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,auto);grid-auto-flow:column;column-gap:14px}
+.wide ol li{padding:1px 0;font-size:.75rem;line-height:1.5;gap:6px;border:0}
+.wide .go{margin-top:4px;font-size:.75rem}
+.wide .grid+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;align-items:start}
+.wide .grid+section h2,.wide .grid+section .note{grid-column:1/-1}
+.wide .grid+section h2{margin:12px 0 0;font-size:1rem}.wide .note{margin:0 0 6px;font-size:.75rem}
+.wide .card{grid-template-columns:1.25rem 27px minmax(0,1fr) auto;gap:8px;padding:4px 10px;margin-bottom:4px;border-radius:8px}
+.wide .card .thumb{width:27px;height:48px;border-radius:4px;grid-row:auto}.wide .card .rank{font-size:.875rem;grid-row:auto}
+.wide h3.v{font-size:.8125rem;-webkit-line-clamp:1}.wide .meta{margin:1px 0 0;font-size:.6875rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wide .card .score{grid-column:auto;display:block;text-align:right}.wide .card .score b{font-size:.875rem}.wide .card .score small{display:none}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.cols h2{margin:10px 0 0;font-size:1rem}.cols .note{margin:0 0 6px}
+.wide .crumb{margin-bottom:4px}.wide .bar{margin-top:4px}.wide .nav{margin-top:8px;font-size:.8125rem}.wide .foot{margin-top:8px}
+.cols .card{padding:2px 10px;margin-bottom:3px;line-height:1.4}.cols .card .thumb{width:24px;height:42px}
+.cols .flags{margin:0;line-height:1}.cols .b{font-size:.6875rem;line-height:1.2;padding:0 6px}
+.wide .bar{display:inline-flex;margin:0 0 0 12px;vertical-align:middle}
+.wide .nav{margin-top:2px}.wide .foot{margin-top:2px;line-height:1.4}.wide:has(.cols){padding-bottom:10px}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:1fr}.wide .grid+section{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.card{grid-template-columns:1.5rem 48px minmax(0,1fr);gap:10px}.card .thumb{width:48px;height:86px;grid-row:1/3}
 .card .rank{grid-row:1/3}.card .score{grid-column:3;text-align:left;display:flex;gap:6px;align-items:baseline}.card .score b{font-size:1rem}}
-</style></head><body><main><div class="crumb"><a href="index.html">메인</a> › 존박</div><h1>존박</h1><div class="sub">검색어: 존박, John Park</div><h2>일별 리포트</h2><a class="day" href="johnpark_2026-12-08.html"><div><b>2026-12-08</b><div class="d2">영상 45건 · 1위: 노래 좀 한다는 아이돌은 한번씩 불러본 노래</div></div><span class="arrow">리포트 보기 →</span></a><a class="day" href="johnpark_2026-12-07.html"><div><b>2026-12-07</b><div class="d2">영상 29건 · 1위: 투컷 디스곡에 제일 신난 타블로와 미쓰라 TOP9 #sho</div></div><span class="arrow">리포트 보기 →</span></a></main><script></script></body></html>
+</style></head><body><main><div class="crumb"><a href="index.html">메인</a> › 존박</div><h1>존박</h1><div class="sub">검색어: 존박, John Park</div><h2>일별 리포트</h2><a class="day" href="johnpark_2026-12-08.html"><div><b>2026-12-08</b><div class="d2">영상 45건 · 계속 오르는 1위: 노래 좀 한다는 아이돌은 한번씩 불러본 노래</div></div><span class="arrow">리포트 보기 →</span></a><a class="day" href="johnpark_2026-12-07.html"><div><b>2026-12-07</b><div class="d2">영상 29건 · 새로 잡힌 1위: 투컷 디스곡에 제일 신난 타블로와 미쓰라 TOP9 #sho</div></div><span class="arrow">리포트 보기 →</span></a></main><script></script></body></html>

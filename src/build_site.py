@@ -41,7 +41,8 @@ h2{font-size:1.125rem;margin:32px 0 12px;letter-spacing:-.01em}
 .lead{display:grid;grid-template-columns:54px minmax(0,1fr);gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .lead:hover .lv{color:var(--acc)}.lt{display:block;font-size:.75rem;color:var(--acc);font-weight:700;margin-bottom:2px}
 .lv{font-size:.875rem;line-height:1.4;font-weight:600;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;transition:color .15s}
-.kwbox h3{font-size:.875rem;margin:18px 0 4px}
+.kwbox h3{font-size:.875rem;margin:18px 0 0}.kwbox h3+.n{margin:0 0 4px;font-size:.75rem}
+.lead+.lead{border-top:0}.note{margin:-8px 0 12px}
 .go{display:inline-block;margin-top:14px;color:var(--acc);font-size:.8125rem;font-weight:700;text-underline-offset:3px}.go:hover{text-decoration:underline}
 ol{list-style:none;padding:0;margin:0;font-variant-numeric:tabular-nums}
 ol li{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line);font-size:.875rem}
@@ -62,7 +63,33 @@ h3.v a:hover{text-decoration:underline;text-underline-offset:3px;color:var(--acc
 .b.review{background:var(--rev-bg);color:var(--rev-fg)}.b.warn{background:var(--wide-bg);color:var(--wide-fg)}
 .empty{color:var(--mut)}.foot{margin-top:36px;color:var(--mut);font-size:.75rem;line-height:1.6}
 .nav{display:flex;justify-content:space-between;margin-top:24px;font-size:.875rem}.nav a{color:var(--acc);font-weight:600}
-@media(max-width:900px){.grid{grid-template-columns:1fr}}
+/* 메인: 인물 카드와 인기 차트가 데스크톱 한 화면에 들어오도록 압축 */
+main.wide{max-width:1180px;padding:14px 16px 32px}
+.wide h1{font-size:1.375rem;display:inline-block;margin:0 12px 0 0}.wide h1+.sub{display:inline-block}
+.wide .grid{margin-top:8px;gap:12px}.wide .kwbox{padding:10px 12px 8px}
+.wide .kwbox h2{display:inline;font-size:1rem}.wide .kwbox>.n{display:inline;margin-left:8px;font-size:.75rem}
+.wide .lead{grid-template-columns:27px minmax(0,1fr);gap:8px;padding:5px 0}.wide .kwbox>.n+.lead{margin-top:6px}
+.wide .lead .thumb{width:27px;height:48px;border-radius:4px}
+.wide .lt{margin:0;line-height:1.3}.wide .lv{font-size:.8125rem;line-height:1.35;-webkit-line-clamp:2}
+.wide .kwbox h3{display:inline-block;margin:6px 6px 0 0;font-size:.8125rem}.wide .kwbox h3+.n{display:inline;font-size:.6875rem}
+.wide ol{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,auto);grid-auto-flow:column;column-gap:14px}
+.wide ol li{padding:1px 0;font-size:.75rem;line-height:1.5;gap:6px;border:0}
+.wide .go{margin-top:4px;font-size:.75rem}
+.wide .grid+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;align-items:start}
+.wide .grid+section h2,.wide .grid+section .note{grid-column:1/-1}
+.wide .grid+section h2{margin:12px 0 0;font-size:1rem}.wide .note{margin:0 0 6px;font-size:.75rem}
+.wide .card{grid-template-columns:1.25rem 27px minmax(0,1fr) auto;gap:8px;padding:4px 10px;margin-bottom:4px;border-radius:8px}
+.wide .card .thumb{width:27px;height:48px;border-radius:4px;grid-row:auto}.wide .card .rank{font-size:.875rem;grid-row:auto}
+.wide h3.v{font-size:.8125rem;-webkit-line-clamp:1}.wide .meta{margin:1px 0 0;font-size:.6875rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wide .card .score{grid-column:auto;display:block;text-align:right}.wide .card .score b{font-size:.875rem}.wide .card .score small{display:none}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.cols h2{margin:10px 0 0;font-size:1rem}.cols .note{margin:0 0 6px}
+.wide .crumb{margin-bottom:4px}.wide .bar{margin-top:4px}.wide .nav{margin-top:8px;font-size:.8125rem}.wide .foot{margin-top:8px}
+.cols .card{padding:2px 10px;margin-bottom:3px;line-height:1.4}.cols .card .thumb{width:24px;height:42px}
+.cols .flags{margin:0;line-height:1}.cols .b{font-size:.6875rem;line-height:1.2;padding:0 6px}
+.wide .bar{display:inline-flex;margin:0 0 0 12px;vertical-align:middle}
+.wide .nav{margin-top:2px}.wide .foot{margin-top:2px;line-height:1.4}.wide:has(.cols){padding-bottom:10px}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:1fr}.wide .grid+section{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.card{grid-template-columns:1.5rem 48px minmax(0,1fr);gap:10px}.card .thumb{width:48px;height:86px;grid-row:1/3}
 .card .rank{grid-row:1/3}.card .score{grid-column:3;text-align:left;display:flex;gap:6px;align-items:baseline}.card .score b{font-size:1rem}}
 """
@@ -111,38 +138,97 @@ def card(r, rank, now):
     return (f'<article class="card{"" if r["shorts"] else " noshorts"}"><div class="rank">{rank}</div>{th}<div class="info">'
             f'<h3 class="v"><a {link}>{e(r["title"])}</a></h3><p class="meta">{e(r["channel_title"])} · {int(hours_since(r["published_at"], now))}시간 전 · '
             f'조회수 {fmt_num(r["views"])} ({delta})</p>{flags}</div>'
-            f'<div class="score"><b>{fmt_num(r["score"])}</b><small>회/시간 · {"증가량" if r["mode"]=="delta" else "평균(첫날)"}</small></div></article>')
+            f'<div class="score"><b>{fmt_num(r["score"])}</b><small>회/시간 · {"최근 증가" if r["mode"]=="delta" else "업로드 후 평균"}</small></div></article>')
 
 TOGGLE = ("const c=document.getElementById('only');function f(){document.querySelectorAll('.card.noshorts')"
           ".forEach(x=>x.style.display=c.checked?'none':'')}if(c){c.onchange=f;f();}")
 
-STOP = set("shorts 쇼츠 영상 하이라이트 레전드 풀버전 비하인드 근황 일상".split())
+STOP = set("shorts 쇼츠 영상 하이라이트 레전드 풀버전 비하인드 근황 일상 예능 예능레전드 이유 유머 웃긴영상".split())
 
-def keywords(mine, n=10):
+def keywords(mine, person, n=10):
+    """뜨는 소재 Top n: (단어, 그 단어가 나온 영상 수). 본인 이름·그룹명은 빼고, 쪼개지는 작품명은 합친다."""
+    names = sorted(person.get("keyword_exclude", []), key=len, reverse=True)
+    name_re = re.compile("|".join(map(re.escape, names)), re.I) if names else None
     words = Counter()
     for r in mine:
-        for w in re.findall(r"[가-힣A-Za-z0-9]{2,}", r["title"] + " " + " ".join(r.get("tags", []))):
-            if w.lower() not in STOP: words[w] += 1
+        text = r["title"] + " " + " ".join(r.get("tags", []))
+        found = set()
+        for label, variants in person.get("keyword_phrases", {}).items():
+            pat = re.compile("|".join(map(re.escape, variants)), re.I)
+            if pat.search(text):
+                found.add(label); text = pat.sub(" ", text)
+        if name_re: text = name_re.sub(" ", text)
+        found.update(w for w in re.findall(r"[가-힣A-Za-z0-9]{2,}", text) if w.lower() not in STOP)
+        words.update(sorted(found))
     return words.most_common(n)
+
+def split_rank(mine):
+    """(계속 오르는 영상, 새로 잡힌 영상). 두 점수는 기준이 달라 한 순위로 섞지 않는다."""
+    return ([r for r in mine if r["mode"] == "delta" and r["score"] > 0],
+            [r for r in mine if r["mode"] == "vph"])
+
+def ranking(title, note, rows, empty, now):
+    body = "".join(card(r, i + 1, now) for i, r in enumerate(rows[:cfg["top_n"]])) or f'<p class="empty">{empty}</p>'
+    return f'<section><h2>{title} Top {cfg["top_n"]}</h2><p class="sub note">{note}</p>{body}</section>'
 
 def kw_list(items):
     return "".join(f'<li><span>{i+1}</span>{e(w)}<em>{c}</em></li>' for i, (w, c) in enumerate(items))
 
 def report_page(person, date, rows, dropped, now, prev_date, next_date):
     mine = [r for r in rows if r["pid"] == person["id"]]
-    shown = mine[:cfg["top_n"]]
+    rising, fresh = split_rank(mine)
     pn = (f'<a href="{person["id"]}_{prev_date}.html">← {prev_date}</a>' if prev_date else "<span></span>")
     nn = (f'<a href="{person["id"]}_{next_date}.html">{next_date} →</a>' if next_date else "<span></span>")
     body = (f'<div class="crumb"><a href="index.html">메인</a> › <a href="{person["id"]}.html">{e(person["name"])}</a> › {date}</div>'
             f'<h1>{e(person["name"])} · {date} 리포트</h1>'
             f'<div class="sub">한국 · 쇼츠 {cfg["short_max_seconds"]}초 이하 · 수집 {now.astimezone(KST).strftime("%H:%M")} KST</div>'
             f'<div class="bar"><label><input type="checkbox" id="only" checked> 쇼츠 확인된 영상만 보기</label></div>'
-            f'<h2>급등 Top {cfg["top_n"]}</h2>' +
-            ("".join(card(r, i + 1, now) for i, r in enumerate(shown)) or '<p class="empty">이 날짜에 해당 영상이 없습니다.</p>') +
+            + '<div class="cols">' + ranking("계속 오르는 영상", "직전 수집 때도 있던 영상 · 그 뒤 늘어난 조회수 기준", rising,
+                      "비교할 직전 수집분이 없거나 조회수가 늘어난 영상이 없습니다.", now)
+            + ranking("새로 잡힌 영상", "이번에 처음 수집된 영상 · 업로드 후 평균 속도 기준", fresh,
+                      "새로 잡힌 영상이 없습니다.", now) + '</div>' +
             f'<div class="nav">{pn}{nn}</div>'
             f'<p class="foot">전체 수집분 중 제외: {" · ".join(f"{k} {v}건" for k, v in dropped.items()) or "없음"}<br>'
-            f'급등 점수 = 시간당 조회수 증가량(전일 스냅샷 대비). 스냅샷이 없는 첫날은 업로드 후 평균 시간당 조회수로 대체.</p>')
-    return page(f'{person["name"]} {date}', body, TOGGLE), mine
+            f'오른쪽 숫자는 시간당 조회수입니다. 두 순위는 계산 기준이 달라 점수를 서로 비교하지 않습니다.</p>')
+    return page(f'{person["name"]} {date}', body, TOGGLE, wide=True), mine
+
+TREND_TITLE = "전체 뜨는 예능 쇼츠"
+
+def build_trend():
+    """data/trend 스냅샷으로 일별 페이지를 만들고, 메인에 넣을 최신 섹션 HTML을 돌려준다."""
+    files = sorted((ROOT / "data" / "trend").glob("20*.json"), reverse=True)
+    dates = [f.stem for f in files]
+    section = ""
+    for i, f in enumerate(files):
+        vs = json.loads(f.read_text(encoding="utf-8"))
+        if not vs: continue
+        now = datetime.fromisoformat(vs[0]["collected_at"].replace("Z", "+00:00"))
+        rows = []
+        for v in vs:
+            if not v.get("is_shorts_page"): continue
+            pt = v.get("prev_collected_at")
+            score, mode = surge_score(v["views"], v.get("prev_views"), v["published_at"], now,
+                                      datetime.fromisoformat(pt.replace("Z", "+00:00")) if pt else None)
+            rows.append(dict(v, status="match", score=score, mode=mode, shorts=True))
+        rows.sort(key=lambda r: r["score"], reverse=True)
+        rising, fresh = split_rank(rows)
+        d = f.stem
+        pn = f'<a href="trend_{dates[i+1]}.html">← {dates[i+1]}</a>' if i + 1 < len(dates) else "<span></span>"
+        nn = f'<a href="trend_{dates[i-1]}.html">{dates[i-1]} →</a>' if i > 0 else "<span></span>"
+        body = (f'<div class="crumb"><a href="index.html">메인</a> › {d}</div><h1>{TREND_TITLE} · {d}</h1>'
+                f'<div class="sub">YouTube 한국 엔터테인먼트 인기 차트 중 쇼츠 · 오른쪽 숫자는 시간당 조회수 · 수집 {now.astimezone(KST).strftime("%H:%M")} KST</div>'
+                + '<div class="cols">' + ranking("계속 오르는 영상", "직전 수집 때도 차트에 있던 영상 · 그 뒤 늘어난 조회수 기준", rising,
+                          "비교할 직전 수집분이 없거나 겹치는 영상이 없습니다.", now)
+                + ranking("새로 잡힌 영상", "이번에 처음 수집된 영상 · 업로드 후 평균 속도 기준", fresh,
+                          "새로 잡힌 영상이 없습니다.", now) + '</div>'
+                + f'<div class="nav">{pn}{nn}</div>')
+        (OUT / f"trend_{d}.html").write_text(page(f"{TREND_TITLE} {d}", body, wide=True), encoding="utf-8")
+        if i == 0:
+            top, note = ((rising, "직전 수집 이후 조회수가 가장 빠르게 늘어난 순") if rising
+                         else (fresh, "업로드 후 평균 조회 속도가 빠른 순"))
+            section = (ranking(TREND_TITLE, f"{d} · YouTube 한국 엔터테인먼트 인기 차트 · {note} · 오른쪽 숫자는 시간당 조회수", top, "해당 영상 없음", now)
+                       + f'<a class="go" href="trend_{d}.html">전체 순위 보기 →</a>')
+    return section
 
 def main():
     OUT.mkdir(exist_ok=True)
@@ -167,12 +253,14 @@ def main():
         for p in cfg["people"]:
             html_, mine = report_page(p, date, rows, dropped, now, prev_d, next_d)
             (OUT / f'{p["id"]}_{date}.html').write_text(html_, encoding="utf-8")
-            summary[p["id"]].append((date, len(mine), mine[0] if mine else None, keywords(mine)))
+            leads = [(label, next((r for r in group if r["shorts"]), None))
+                     for label, group in zip(("계속 오르는 1위", "새로 잡힌 1위"), split_rank(mine))]
+            summary[p["id"]].append((date, len(mine), [x for x in leads if x[1]], keywords(mine, p)))
     # 키워드 페이지 (2단): 일별 목록
     for p in cfg["people"]:
         items = "".join(
             f'<a class="day" href="{p["id"]}_{d}.html"><div><b>{d}</b><div class="d2">'
-            + (f'영상 {n}건 · 1위: {e(top["title"][:32])}' if top else '해당 영상 없음') +
+            + (f'영상 {n}건 · {top[0][0]}: {e(top[0][1]["title"][:32])}' if top else '해당 영상 없음') +
             '</div></div><span class="arrow">리포트 보기 →</span></a>' for d, n, top, _kw in summary[p["id"]])
         al = ", ".join(p["aliases"] + p["ambiguous_aliases"])
         body = (f'<div class="crumb"><a href="index.html">메인</a> › {e(p["name"])}</div><h1>{e(p["name"])}</h1>'
@@ -183,18 +271,17 @@ def main():
     for p in cfg["people"]:
         d, n, top, kws = summary[p["id"]][0]
         lead = ""
-        if top:
-            _u, th = thumb(top, link=False)
-            lead = (f'<a class="lead" href="{p["id"]}_{d}.html">{th}'
-                    f'<span><span class="lt">급등 1위</span><span class="lv">{e(top["title"])}</span></span></a>')
-        else:
-            lead = '<p class="empty">해당 영상 없음</p>'
+        for label, r in top:
+            _u, th = thumb(r, link=False)
+            lead += (f'<a class="lead" href="{p["id"]}_{d}.html">{th}'
+                     f'<span><span class="lt">{label}</span><span class="lv">{e(r["title"])}</span></span></a>')
+        lead = lead or '<p class="empty">해당 영상 없음</p>'
         cards += (f'<section class="kwbox"><h2><a href="{p["id"]}.html">{e(p["name"])}</a></h2><p class="n">최근 리포트 {d} · 영상 {n}건</p>{lead}'
-                  f'<h3>연관 검색어 Top 10</h3>'
+                  f'<h3>뜨는 소재 Top 10</h3><p class="n">제목·태그에 나온 영상 수</p>'
                   + (f'<ol>{kw_list(kws)}</ol>' if kws else '<p class="empty">키워드 없음</p>') +
                   f'<a class="go" href="{p["id"]}_{d}.html">{d} 리포트 보기 →</a></section>')
     body = (f'<h1>숏폼 트렌드 모니터</h1><div class="sub">한국 · 쇼츠 {cfg["short_max_seconds"]}초 이하 · 매일 1회 업데이트</div>'
-            f'<div class="grid">{cards}</div>')
+            f'<div class="grid">{cards}</div>{build_trend()}')
     (OUT / "index.html").write_text(page("숏폼 트렌드 모니터", body, wide=True), encoding="utf-8")
     print("built:", sorted(x.name for x in OUT.glob("*.html")))
 
